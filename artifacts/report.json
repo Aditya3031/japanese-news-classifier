@@ -1,0 +1,298 @@
+{
+  "dataset": {
+    "articles": 7367,
+    "train": 5156,
+    "val": 1105,
+    "test": 1106
+  },
+  "selected": {
+    "text": "strict",
+    "features": "char",
+    "C": 100.0,
+    "val_macro_f1": 0.9452,
+    "test_accuracy": 0.9458,
+    "test_macro_f1": 0.9412,
+    "train_seconds": 27.7
+  },
+  "results": [
+    {
+      "text": "raw",
+      "features": "char",
+      "C": 100.0,
+      "val_macro_f1": 0.9652,
+      "test_accuracy": 0.9647,
+      "test_macro_f1": 0.962,
+      "train_seconds": 38.8
+    },
+    {
+      "text": "raw",
+      "features": "word",
+      "C": 100.0,
+      "val_macro_f1": 0.9513,
+      "test_accuracy": 0.9521,
+      "test_macro_f1": 0.9484,
+      "train_seconds": 42.6
+    },
+    {
+      "text": "raw",
+      "features": "word+char",
+      "C": 10.0,
+      "val_macro_f1": 0.9611,
+      "test_accuracy": 0.9593,
+      "test_macro_f1": 0.9566,
+      "train_seconds": 83.8
+    },
+    {
+      "text": "light",
+      "features": "char",
+      "C": 100.0,
+      "val_macro_f1": 0.9448,
+      "test_accuracy": 0.9503,
+      "test_macro_f1": 0.9457,
+      "train_seconds": 49.8
+    },
+    {
+      "text": "light",
+      "features": "word",
+      "C": 100.0,
+      "val_macro_f1": 0.933,
+      "test_accuracy": 0.9331,
+      "test_macro_f1": 0.9278,
+      "train_seconds": 40.3
+    },
+    {
+      "text": "light",
+      "features": "word+char",
+      "C": 100.0,
+      "val_macro_f1": 0.942,
+      "test_accuracy": 0.9503,
+      "test_macro_f1": 0.9461,
+      "train_seconds": 63.7
+    },
+    {
+      "text": "strict",
+      "features": "char",
+      "C": 100.0,
+      "val_macro_f1": 0.9452,
+      "test_accuracy": 0.9458,
+      "test_macro_f1": 0.9412,
+      "train_seconds": 27.7
+    },
+    {
+      "text": "strict",
+      "features": "word",
+      "C": 100.0,
+      "val_macro_f1": 0.9321,
+      "test_accuracy": 0.9313,
+      "test_macro_f1": 0.9265,
+      "train_seconds": 25.9
+    },
+    {
+      "text": "strict",
+      "features": "word+char",
+      "C": 100.0,
+      "val_macro_f1": 0.9439,
+      "test_accuracy": 0.9458,
+      "test_macro_f1": 0.941,
+      "train_seconds": 52.1
+    }
+  ],
+  "per_class": {
+    "dokujo-tsushin": {
+      "precision": 0.9312977099236641,
+      "recall": 0.9312977099236641,
+      "f1-score": 0.9312977099236641,
+      "support": 131.0
+    },
+    "it-life-hack": {
+      "precision": 0.9922480620155039,
+      "recall": 0.9770992366412213,
+      "f1-score": 0.9846153846153847,
+      "support": 131.0
+    },
+    "kaden-channel": {
+      "precision": 0.9090909090909091,
+      "recall": 0.9302325581395349,
+      "f1-score": 0.9195402298850575,
+      "support": 129.0
+    },
+    "livedoor-homme": {
+      "precision": 0.9384615384615385,
+      "recall": 0.7922077922077922,
+      "f1-score": 0.8591549295774648,
+      "support": 77.0
+    },
+    "movie-enter": {
+      "precision": 0.9558823529411765,
+      "recall": 0.9923664122137404,
+      "f1-score": 0.9737827715355806,
+      "support": 131.0
+    },
+    "peachy": {
+      "precision": 0.8846153846153846,
+      "recall": 0.9126984126984127,
+      "f1-score": 0.8984375,
+      "support": 126.0
+    },
+    "smax": {
+      "precision": 0.9701492537313433,
+      "recall": 0.9923664122137404,
+      "f1-score": 0.9811320754716981,
+      "support": 131.0
+    },
+    "sports-watch": {
+      "precision": 0.9436619718309859,
+      "recall": 0.9925925925925926,
+      "f1-score": 0.9675090252707581,
+      "support": 135.0
+    },
+    "topic-news": {
+      "precision": 0.9906542056074766,
+      "recall": 0.9217391304347826,
+      "f1-score": 0.954954954954955,
+      "support": 115.0
+    },
+    "accuracy": 0.945750452079566,
+    "macro avg": {
+      "precision": 0.9462290431353314,
+      "recall": 0.938066695229498,
+      "f1-score": 0.9411582868038403,
+      "support": 1106.0
+    },
+    "weighted avg": {
+      "precision": 0.9463020258914813,
+      "recall": 0.945750452079566,
+      "f1-score": 0.9452900025375935,
+      "support": 1106.0
+    }
+  },
+  "top_terms": {
+    "dokujo-tsushin": [
+      "独女",
+      "さん(",
+      "ん(",
+      "女性",
+      "歳)",
+      "..",
+      "。 「",
+      "...",
+      "ん(3",
+      "(3",
+      " 「",
+      "女の"
+    ],
+    "it-life-hack": [
+      "る ",
+      " ・",
+      "見る",
+      "og",
+      "pc",
+      "ge",
+      "oge",
+      "er:",
+      "事をも",
+      "tog",
+      "ニコ",
+      "製品"
+    ],
+    "kaden-channel": [
+      "だ。",
+      "とだ。",
+      "ことだ",
+      "ソニ",
+      "とだ",
+      "だ。 ",
+      "いうこ",
+      "うこ",
+      "うこと",
+      "ソニー",
+      "る。",
+      "という"
+    ],
+    "livedoor-homme": [
+      "ネス",
+      "転職",
+      "ゴルフ",
+      "ビジネ",
+      "ジネス",
+      "ジネ",
+      "ゴル",
+      "ビジ",
+      "クルマ",
+      "ルフ",
+      "ャツ",
+      "シャツ"
+    ],
+    "movie-enter": [
+      "映画",
+      "映画『",
+      "画『",
+      "公開",
+      " ・",
+      "本作",
+      "作品",
+      "演じ",
+      "。 ・",
+      "作の",
+      " - ",
+      " ・『"
+    ],
+    "peachy": [
+      "す。 ",
+      "す。",
+      "ます。",
+      "女子",
+      "ました",
+      "ます",
+      "まし",
+      "です。",
+      "さん",
+      "です",
+      "ね。 ",
+      "うです"
+    ],
+    "smax": [
+      "す。 ",
+      "ます。",
+      "す。",
+      "ます",
+      "ていま",
+      "います",
+      "フォン",
+      "トフォ",
+      "スマー",
+      "マート",
+      "ォン",
+      "いま"
+    ],
+    "sports-watch": [
+      "選手",
+      "試合",
+      "代表",
+      "野球",
+      "本代",
+      "本代表",
+      "日本代",
+      "、「",
+      "サッカ",
+      "」と",
+      "サッ",
+      "大会"
+    ],
+    "topic-news": [
+      "ト掲示",
+      "ト掲",
+      "ット掲",
+      "掲示板",
+      "示板",
+      "掲示",
+      "」「",
+      "示板で",
+      "板で",
+      "ネット",
+      "ネッ",
+      " 【"
+    ]
+  },
+  "trained_date": "2026-12-19"
+}

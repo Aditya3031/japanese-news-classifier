@@ -1,0 +1,19 @@
+[project]
+name = "jnc"
+version = "1.0.0"
+description = "Japanese news topic classification with MeCab tokenisation, TF-IDF and logistic regression"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+jnc = ["static/*.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
