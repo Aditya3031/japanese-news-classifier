@@ -12,6 +12,8 @@ that leakage, removes it step by step, and ships the model trained on cleaned te
 
 **Stack:** Python · scikit-learn · MeCab (fugashi + UniDic) · FastAPI · pytest · Docker
 
+<p align="center"><img src="docs/img/demo.jpg" width="560" alt="Web demo: a movie headline classified as 映画エンタメ with the terms that drove the prediction"></p>
+
 ## Results
 
 7,367 articles, stratified 70 / 15 / 15 split (5,156 train / 1,105 validation / 1,106 test).
@@ -117,3 +119,7 @@ A trained model is included in `artifacts/`, so the API and demo run without ret
 
 [livedoor news corpus](https://www.rondhuit.com/download.html#ldcc) by RONDHUIT, licensed
 CC BY-ND 2.1 JP. The corpus is downloaded at run time and is not redistributed in this repository.
+
+## License
+
+Code: MIT, see [LICENSE](LICENSE). Data licensing is described above.
