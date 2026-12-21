@@ -123,3 +123,7 @@ CC BY-ND 2.1 JP. The corpus is downloaded at run time and is not redistributed i
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). Data licensing is described above.
+
+## Behind the project
+
+Why I built this, what I tried, what was hard and what I would improve next: [STORY.md](STORY.md).
